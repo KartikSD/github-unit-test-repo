@@ -9,5 +9,4 @@ module.exports = {
     multiply,
     addition
 }
-
-# need to add a secret for secret scanning testing
+// # need to add a secret for secret scanning testing
