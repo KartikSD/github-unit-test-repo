@@ -13,3 +13,7 @@ test("add two numbers", () => {
 test("subtract two numbers", () => {
   expect(appOperations.substract(0, 5)).toBe(-5);
 });
+
+test("divide two numbers", () => {
+  expect(appOperations.division(10, 5)).toBe(2);
+});
