@@ -1,5 +1,3 @@
-sampleSecret = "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"
-
 function multiply(num1, num2) {
   return num1 * num2;
 }
